@@ -1,19 +1,17 @@
-
 {
   "name": "threejs-ai-studio",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Three.js AI Animation MCP Server",
   "scripts": {
-    "start": "node server.js"
-  },
-  "engines": {
-    "node": ">=20"
+    "deploy": "wrangler deploy"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.12.1",
-    "express": "^4.21.2",
+    "agents": "latest",
+    "@modelcontextprotocol/server": "^2.4.0",
     "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "wrangler": "latest"
   }
 }
